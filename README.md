@@ -52,3 +52,4 @@ To verify the configuration:
 1. Go to [SSL Labs Server Test](https://www.ssllabs.com/ssltest/).
 2. Enter your domain.
 3. You should receive an **"A" grade**.
+<img width="1088" height="531" alt="Screenshot from 2026-04-10 08-53-31" src="https://github.com/user-attachments/assets/d2a82c23-2626-4006-9f7f-814ccf2c3a77" />
